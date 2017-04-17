@@ -1,7 +1,8 @@
 all of these assume Anaconda/Python 3.5 + sqlalchemy
 
 ## CAD/RMS
-import sqlalchemy, odo, pandas, os, re, math
+```python
+import sqlalchemy, pandas, os
 # user = os.environ['RMS_USER']
 user = ""
 # pword = os.environ['RMS_PASS']
@@ -12,6 +13,7 @@ host = ""
 db = ""
 rms_engine = sqlalchemy.create_engine('mssql+pymssql://{}:{}@{}/{}'.format(user, pword, host, db))
 rms_connection = rms_engine.connect()
+```
 
 
 
