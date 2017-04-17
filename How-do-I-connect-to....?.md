@@ -1,8 +1,19 @@
 all of these assume Anaconda/Python 3.5 + sqlalchemy
 
-## CAD
+## CAD/RMS
+import sqlalchemy, odo, pandas, os, re, math
+# user = os.environ['RMS_USER']
+user = ""
+# pword = os.environ['RMS_PASS']
+pword = ""
+# host = os.environ['RMS_HOST']
+host = ""
+# db = os.environ['RMS_DB']
+db = ""
+rms_engine = sqlalchemy.create_engine('mssql+pymssql://{}:{}@{}/{}'.format(user, pword, host, db))
+rms_connection = rms_engine.connect()
 
-## RMS
+
 
 ## Tidemark
 - [install cx_Oracle](https://pypi.python.org/pypi/cx_Oracle/) Windows, 64bit, Python3.5
