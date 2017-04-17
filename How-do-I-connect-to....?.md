@@ -11,7 +11,7 @@ all of these assume Anaconda/Python 3.5 + sqlalchemy
 ```python
 import cx_Oracle
 import sqlalchemy
-engine = sqlalchemy.create_engine('oracle://pplantst:chris@10.208.36.9:1521/tmprod')
+engine = sqlalchemy.create_engine('oracle://USER:PASS@HOST:PORT/DB')
 connection = engine.connect()
 result = connection.execute('select tablespace_name, table_name from all_tables')
 ```
