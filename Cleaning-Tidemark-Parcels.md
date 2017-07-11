@@ -55,7 +55,7 @@ def clean_pnum(pnum):
 ```
 ### Usage
 
-First, connect to Tidemark as outlined here: https://github.com/CityOfDetroit/etl/wiki/Connect-to-DBs#tidemark
+First, connect to Tidemark as outlined [here](https://github.com/CityOfDetroit/etl/wiki/Connect-to-DBs#tidemark).
 
 Then, query and read Tidemark's `CASE_PARCEL` table into a `pandas` dataframe:
 ```
