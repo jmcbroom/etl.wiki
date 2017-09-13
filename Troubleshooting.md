@@ -6,3 +6,8 @@ Make sure it's in `~/.env` on the ETL server.
 
 ### `UPSERT` to Socrata is appending! 
 You need to declare a row identifier.
+
+### `.sh` scripts are failing in bizarre ways
+Make sure you don't have any hidden `/r` lurking; this will show you: `od -c update.sh | grep --color=yes "\r"`
+
+I had to retype my shell scripts in `nano` to remove these.
