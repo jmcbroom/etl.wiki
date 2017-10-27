@@ -17,8 +17,18 @@ end as permit_completed
 Pandas likes to insert `NaN`. Use a case to avoid sending these up:
 
 ```
+case estimated_cost when 'NaN' then null else estimated_cost end
+```
 
 ## Location
+
+Use a case here:
+
+```
+case when latitude is null then null else
+  concat('location (', lat, ',', lng, ')')
+end
+```
 
 # AGO
 
